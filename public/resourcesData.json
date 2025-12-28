@@ -1,0 +1,40 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "category": "ML Roadmap",
+      "title": "Machine Learning Roadmap",
+      "description": "Complete ML learning path from fundamentals to advanced topics",
+      "link": "https://kp-road-map.vercel.app/roadmaps/ml-roadmap",
+      "icon": "🧠",
+      "color": "from-blue-600 to-cyan-600"
+    },
+    {
+      "id": 2,
+      "category": "Learning Resources",
+      "title": "Web Development Sheet",
+      "description": "Comprehensive web dev concepts and best practices",
+      "link": "#",
+      "icon": "🌐",
+      "color": "from-purple-600 to-pink-600"
+    },
+    {
+      "id": 3,
+      "category": "Learning Resources",
+      "title": "ML Concepts Sheet",
+      "description": "Quick reference for ML algorithms and techniques",
+      "link": "#",
+      "icon": "📊",
+      "color": "from-orange-600 to-red-600"
+    },
+    {
+      "id": 4,
+      "category": "Project Ideas",
+      "title": "ML Project Ideas",
+      "description": "Curated list of ML projects to build and enhance your portfolio",
+      "link": "#",
+      "icon": "💡",
+      "color": "from-green-600 to-teal-600"
+    }
+  ]
+}

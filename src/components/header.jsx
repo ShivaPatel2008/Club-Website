@@ -29,7 +29,7 @@ const Header = () => {
           {/* Desktop Navigation */}
           <nav className="hidden md:block">
             <ul className="flex space-x-8">
-              {['home', 'gsoc', 'teams', 'contact'].map((item) => (
+              {['home', 'gsoc', 'resources', 'teams', 'contact'].map((item) => (
                 <li key={item}>
                   <NavLink
                     to={`/${item}`}
@@ -56,7 +56,7 @@ const Header = () => {
         {isMenuOpen && (
           <nav className="md:hidden">
             <ul className="pt-4 pb-3">
-              {['home', 'gsoc', 'teams', 'contact'].map((item) => (
+              {['home', 'gsoc', 'resources', 'teams', 'contact'].map((item) => (
                 <li key={item} className="mb-3">
                   <NavLink
                     to={`/${item}`}

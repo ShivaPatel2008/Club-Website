@@ -22,7 +22,7 @@ function Footer() {
           <div className="text-center sm:text-left mx-10">
             <h3 className="font-extrabold text-xl mb-4">Quick Links</h3>
             <ul className="space-y-3">
-              {['HOME', 'GSOC', 'TEAMS', 'CONTACT'].map((link) => (
+              {['HOME', 'GSOC', 'RESOURCES', 'TEAMS', 'CONTACT'].map((link) => (
                 <li key={link}>
                   <Link
                     to={`${link.toLowerCase()}`}

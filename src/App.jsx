@@ -7,10 +7,10 @@ import Gsoc from '../src/pages/gsoc';
 import Teams from '../src/pages/teams';
 import Contact from './pages/contact';
 import Blogs from './pages/blogs';
+import Resources from './pages/resources';
 import ScrollToTop from './components/ScrollToTop';
 import BlogDetail from './pages/blog/[slug]';
 import ProjectDetail from './pages/projects/[slug]'
-
 function App() {
     return (
         <Router>
@@ -21,6 +21,7 @@ function App() {
                     <Route path="/home" element={<Home />} />
                     <Route path="/" element={<Home />} />
                     <Route path="/gsoc" element={<Gsoc />} />
+                    <Route path="/resources" element={<Resources />} />
                     <Route path="/teams" element={<Teams />} />
                     <Route path="/contact" element={<Contact />} />
                     <Route path="/blogs" element={<Blogs />} />

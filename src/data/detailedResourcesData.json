@@ -1,0 +1,257 @@
+{
+  "title": "KamandPrompt Resources",
+  "subtitle": "2024–25 Season",
+  "description": "A curated collection of session slides, video guides, roadmaps, and reference material shared during the 2024–25 season.",
+  "categories": [
+    {
+      "id": 1,
+      "name": "Introduction to Programming",
+      "icon": "🔰",
+      "color": "from-blue-600 to-cyan-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Slides & Material",
+          "type": "📄",
+          "link": "https://drive.google.com/file/d/1ROs7O3JrVLFTInZ_Y3MQ83tTtTw0JUHq/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Git & GitHub Essentials",
+      "icon": "🧠",
+      "color": "from-orange-600 to-red-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Slides (Canva)",
+          "type": "📑",
+          "link": "https://www.canva.com/design/DAFdPS66-rU/fRFMobOttRw7lbfhgmHHTg/view?utm_content=DAFdPS66-rU&utm_campaign=designshare&utm_medium=link&utm_source=editor"
+        },
+        {
+          "id": 2,
+          "title": "KamandPrompt Git Repo",
+          "type": "💻",
+          "link": "https://github.com/KamandPrompt/TIPSessionGit"
+        },
+        {
+          "id": 3,
+          "title": "Video Tutorial - Git/GitHub Basics",
+          "type": "🎥",
+          "link": "https://youtu.be/Ez8F0nW6S-w?feature=shared"
+        },
+        {
+          "id": 4,
+          "title": "Guide to Video 1",
+          "type": "🧾",
+          "link": "https://drive.google.com/file/d/1MvML0eg_80lFbEkJiRFmQrWoQ_R0kNQw/view?usp=sharing"
+        },
+        {
+          "id": 5,
+          "title": "Guide to Video 2",
+          "type": "🧾",
+          "link": "https://drive.google.com/file/d/1RvzzvKSDzCpyisYR19oGbsAiXFFfRmEN/view?usp=sharing",
+          "note": "Both videos are in the Canva slides"
+        }
+      ],
+      "practice": [
+        "Create a repository, push to GitHub",
+        "Clone a repo, make a new branch, and raise a pull request"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "AI/ML Resources",
+      "icon": "🤖",
+      "color": "from-purple-600 to-pink-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Intro to AI/ML (Slides)",
+          "type": "📑",
+          "link": "https://www.canva.com/design/DAGeKdyut6M/hIFekYGaXgLz2XKP2az1cw/view?utm_content=DAGeKdyut6M&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha037a6b650#98"
+        },
+        {
+          "id": 2,
+          "title": "Resource Sheet (CampusX Must)",
+          "type": "📘",
+          "link": "https://docs.google.com/document/d/1ZdLptEjpUKIp9l5EQuD_juiljKVAmt1cikaIaOxdMjk/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Web Development",
+      "icon": "🌐",
+      "color": "from-green-600 to-teal-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Web Dev Guide",
+          "type": "📘",
+          "link": "https://docs.google.com/document/d/1SF7CFuY5eZNi9e4QomqOK2yVIq1xMFA94MqHHqeyQyE/edit?usp=sharing"
+        },
+        {
+          "id": 2,
+          "title": "Project Ideas for IIT Mandi Students",
+          "type": "💡",
+          "link": "https://docs.google.com/document/d/1WwFevNwANF8N_WTD_CSvA70OrfcyLIbi1RrJ75C1b2E/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "App Development",
+      "icon": "📱",
+      "color": "from-indigo-600 to-blue-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "App Dev Guide",
+          "type": "📘",
+          "link": "https://docs.google.com/document/d/1Dy5Ak11tsSPxeZJ4lAsoPdJpt9JJ03ap6OyDJ8WqMpY/edit?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Competitive Programming (CP)",
+      "icon": "📊",
+      "color": "from-yellow-600 to-orange-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "C++ Resources (Document)",
+          "type": "📘",
+          "link": "https://docs.google.com/document/d/1yQtlhSphUMrDmDGURa6IWv9s2pKDw8snHbURQmppWsE/edit?usp=sharing"
+        },
+        {
+          "id": 2,
+          "title": "Video: C++ STL for CP",
+          "type": "🎥",
+          "link": "https://www.youtube.com/watch?v=j8nAHeVKL08"
+        },
+        {
+          "id": 3,
+          "title": "CP Roadmap by IIT Mandi",
+          "type": "🗺️",
+          "link": "https://drive.google.com/file/d/1AyCtMgyK7YqDpwDd-zHzt4qYho4HEi-Z/view?usp=sharing"
+        },
+        {
+          "id": 4,
+          "title": "TLE CP Roadmap Video",
+          "type": "🎥",
+          "link": "https://youtu.be/n-Xkbqcfi9w?si=rOCCqLuz2ZgA43Om"
+        },
+        {
+          "id": 5,
+          "title": "How to Be Good at CP (Doc)",
+          "type": "💡",
+          "link": "https://docs.google.com/document/d/1sA20tSbsXsnuEr-gU5VPUq6BItV_LAaDOXA5qIJRrdQ/edit?tab=t.0"
+        },
+        {
+          "id": 6,
+          "title": "Topics List",
+          "type": "📝",
+          "link": "https://youkn0wwho.academy/topic-list"
+        }
+      ],
+      "practice": [
+        {
+          "name": "CP-31 Sheet",
+          "type": "📘",
+          "link": "https://www.tle-eliminators.com/cp-sheet"
+        },
+        {
+          "name": "Dynamic A2OJ Ladder",
+          "type": "🔄",
+          "link": "https://dynamica2oj.online/"
+        },
+        {
+          "name": "Codeforces Problemset",
+          "type": "💻",
+          "link": "https://codeforces.com/problemset"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Hacktoberfest & Open Source",
+      "icon": "🌍",
+      "color": "from-red-600 to-pink-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Hacktoberfest Website",
+          "type": "🌐",
+          "link": "https://hacktoberfest.com/"
+        },
+        {
+          "id": 2,
+          "title": "Blog: Gear Up for Hacktoberfest – IIT Mandi",
+          "type": "📝",
+          "link": "https://dev.to/luv_sharma_cfa5d80d379937/gear-up-for-hacktoberfest-iit-mandi-students-empowering-open-source-together-64d"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "DSA & Internship Preparation",
+      "icon": "📚",
+      "color": "from-cyan-600 to-blue-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Striver DSA Playlist",
+          "type": "🎥",
+          "link": "https://youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&feature=shared"
+        },
+        {
+          "id": 2,
+          "title": "Love Babbar DSA Playlist",
+          "type": "🎥",
+          "link": "https://youtube.com/playlist?list=PLDzeHZWIZsTryvtXdMr6rPh4IDexB5NIA&feature=shared"
+        },
+        {
+          "id": 3,
+          "title": "Striver A2Z Sheet",
+          "type": "📘",
+          "link": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/"
+        },
+        {
+          "id": 4,
+          "title": "SDE Sheet – Top Problems",
+          "type": "🧠",
+          "link": "https://takeuforward.org/interviews/strivers-sde-sheet-top-coding-interview-problems"
+        },
+        {
+          "id": 5,
+          "title": "Last Moment DSA Sheet",
+          "type": "📝",
+          "link": "https://takeuforward.org/interview-sheets/strivers-79-last-moment-dsa-sheet-ace-interviews"
+        },
+        {
+          "id": 6,
+          "title": "InterviewBit Practice Platform",
+          "type": "💻",
+          "link": "https://www.interviewbit.com/courses/programming/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Bonus",
+      "icon": "🎁",
+      "color": "from-rose-600 to-red-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Resume Template (Overleaf)",
+          "type": "📄",
+          "link": "https://www.overleaf.com/read/cbwsmhsqhjsn#1862d1"
+        }
+      ]
+    }
+  ]
+}

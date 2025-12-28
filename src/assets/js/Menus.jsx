@@ -3,6 +3,7 @@ export const QUICKLINKS = [
     { name: "About Us", link: "#" },
     { name: "Team", link: "#" },
     { name: "GSoC", link: "#" },
+    { name: "Resources", link: "/resources" },
     { name: "Contact", link: "#" },
     { name: "Team Archive", link: "/team-archive"}
   ]

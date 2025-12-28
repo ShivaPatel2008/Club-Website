@@ -1,0 +1,257 @@
+{
+  "title": "KamandPrompt Resources",
+  "subtitle": "2024–25 Season",
+  "description": "A curated collection of session slides, video guides, roadmaps, and reference material shared during the 2024–25 season.",
+  "categories": [
+    {
+      "id": 1,
+      "name": "Introduction to Programming",
+      "icon": "🔰",
+      "color": "from-blue-600 to-cyan-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Slides & Material",
+          "type": "📄",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Git & GitHub Essentials",
+      "icon": "🧠",
+      "color": "from-orange-600 to-red-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Slides (Canva)",
+          "type": "📑",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "title": "KamandPrompt Git Repo",
+          "type": "💻",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "title": "Video Tutorial - Git/GitHub Basics",
+          "type": "🎥",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "title": "Guide to Video 1",
+          "type": "🧾",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "title": "Guide to Video 2",
+          "type": "🧾",
+          "link": "#",
+          "note": "Both videos are in the Canva slides"
+        }
+      ],
+      "practice": [
+        "Create a repository, push to GitHub",
+        "Clone a repo, make a new branch, and raise a pull request"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "AI/ML Resources",
+      "icon": "🤖",
+      "color": "from-purple-600 to-pink-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Intro to AI/ML (Slides)",
+          "type": "📑",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "title": "Resource Sheet (CampusX Must)",
+          "type": "📘",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Web Development",
+      "icon": "🌐",
+      "color": "from-green-600 to-teal-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Web Dev Guide",
+          "type": "📘",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "title": "Project Ideas for IIT Mandi Students",
+          "type": "💡",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "App Development",
+      "icon": "📱",
+      "color": "from-indigo-600 to-blue-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "App Dev Guide",
+          "type": "📘",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Competitive Programming (CP)",
+      "icon": "📊",
+      "color": "from-yellow-600 to-orange-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "C++ Resources (Document)",
+          "type": "📘",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "title": "Video: C++ STL for CP",
+          "type": "🎥",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "title": "CP Roadmap by IIT Mandi",
+          "type": "🗺️",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "title": "TLE CP Roadmap Video",
+          "type": "🎥",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "title": "How to Be Good at CP (Doc)",
+          "type": "💡",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "title": "Topics List",
+          "type": "📝",
+          "link": "#"
+        }
+      ],
+      "practice": [
+        {
+          "name": "CP-31 Sheet",
+          "type": "📘",
+          "link": "#"
+        },
+        {
+          "name": "Dynamic A2OJ Ladder",
+          "type": "🔄",
+          "link": "#"
+        },
+        {
+          "name": "Codeforces Problemset",
+          "type": "💻",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Hacktoberfest & Open Source",
+      "icon": "🌍",
+      "color": "from-red-600 to-pink-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Hacktoberfest Website",
+          "type": "🌐",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "title": "Blog: Gear Up for Hacktoberfest – IIT Mandi",
+          "type": "📝",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "DSA & Internship Preparation",
+      "icon": "📚",
+      "color": "from-cyan-600 to-blue-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Striver DSA Playlist",
+          "type": "🎥",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "title": "Love Babbar DSA Playlist",
+          "type": "🎥",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "title": "Striver A2Z Sheet",
+          "type": "📘",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "title": "SDE Sheet – Top Problems",
+          "type": "🧠",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "title": "Last Moment DSA Sheet",
+          "type": "📝",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "title": "InterviewBit Practice Platform",
+          "type": "💻",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Bonus",
+      "icon": "🎁",
+      "color": "from-rose-600 to-red-600",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Resume Template (Overleaf)",
+          "type": "📄",
+          "link": "#"
+        }
+      ]
+    }
+  ]
+}

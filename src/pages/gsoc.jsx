@@ -1,7 +1,7 @@
 import React from 'react';
 import Card from '../components/card';
 import bg from '../assets/bg.jpg';
-import gsocData from '../../public/gsocData.json';
+import gsocData from '../data/gsocData.json';
 
 const Gsoc = () => {
   return (
